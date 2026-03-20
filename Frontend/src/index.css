@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+
+  /* Brand theme (matches thebigbranding.com palette) */
+  --brand-50: #f5edff;
+  --brand-100: #ead7ff;
+  --brand-200: #d3b0ff;
+  --brand-300: #b97eff;
+  --brand-400: #9b52ff;
+  --brand-500: #7f2aff;
+  --brand-600: #6a19e6;
+  --brand-700: #5714b8;
+  --brand-800: #45108f;
+  --brand-900: #340c6f;
+
+  --text: #111827;
+  --muted: #6b7280;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  color: var(--text);
+  background: radial-gradient(900px circle at 15% 10%, rgba(127, 42, 255, 0.1), transparent 45%),
+    radial-gradient(850px circle at 85% 0%, rgba(192, 132, 252, 0.1), transparent 45%),
+    #ffffff;
+  scroll-behavior: smooth;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
